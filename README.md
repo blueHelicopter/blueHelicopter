@@ -10,7 +10,7 @@ I build tools for automating document processing and routine tasks.
 
 Automation of occupational safety assessment documents:
 - splitting Word documents
-- inserting signatures
+- inserting signatures and dates
 - exporting to PDF
 
 👉 https://github.com/bluehelicopter/autosigntool
