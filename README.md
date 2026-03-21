@@ -22,3 +22,7 @@ Automation of occupational safety assessment documents:
 - C#
 - .NET
 - Visual Studio
+
+## Contact
+
+Email: levt6974@gmail.com
